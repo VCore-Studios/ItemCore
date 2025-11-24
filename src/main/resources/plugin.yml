@@ -1,0 +1,7 @@
+name: ItemCore
+version: '0.0.1'
+main: com.vcore.itemCore.ItemCore
+api-version: '1.21.8'
+load: STARTUP
+authors: [ DNFneca ]
+description: Lyphea
